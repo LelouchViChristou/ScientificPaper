@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Document Embeddings for Long Texts from Transformers and Autoencoders"
+authors:
+  - family-names: Christou
+    given-names: Lenos
+    orcid: "https://orcid.org/0009-0009-1141-9556"
+  - family-names: Bompotas
+    given-names: A.
+  - family-names: Kalogeropoulos
+    given-names: N.-R.
+  - family-names: Makris
+    given-names: C.
+license: MIT
+repository-code: "https://github.com/LelouchViChristou/ScientificPaper"
+preferred-citation:
+  type: conference-paper
+  title: "Document Embeddings for Long Texts from Transformers and Autoencoders"
+  authors:
+    - family-names: Christou
+      given-names: Lenos
+    - family-names: Bompotas
+      given-names: A.
+    - family-names: Kalogeropoulos
+      given-names: N.-R.
+    - family-names: Makris
+      given-names: C.
+  collection-title: "2025 16th International Conference on Information, Intelligence, Systems & Applications (IISA)"
+  conference:
+    name: "IISA 2025"
+    city: Mytilene
+    country: GR
+  start: 1
+  end: 7
+  year: 2025
+  doi: "10.1109/IISA66859.2025.11311194"

@@ -1,0 +1,15 @@
+torch
+sentence-transformers
+transformers
+datasets
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+nltk
+gensim
+swifter
+dask[dataframe,distributed]
+tqdm
+tensorflow
